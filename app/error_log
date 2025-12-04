@@ -1,0 +1,5 @@
+[02-Dec-2025 17:02:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'vietrust_Hosting.withdraws' doesn't exist in /home/vietrust/public_html/app/wallet.php:71
+Stack trace:
+#0 /home/vietrust/public_html/app/wallet.php(71): mysqli->query()
+#1 {main}
+  thrown in /home/vietrust/public_html/app/wallet.php on line 71
